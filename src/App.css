@@ -1,0 +1,16 @@
+body {
+  background-color:  tan;
+  min-height:  100vh;
+}
+p {
+  color: black;
+}
+ul {
+  color: black;
+}
+h1 {
+  color: brown;
+}
+a {
+  color: blue;
+}
